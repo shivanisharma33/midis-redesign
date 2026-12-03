@@ -1,26 +1,129 @@
 @import "tailwindcss";
 
+/* ---------- MIDIS design tokens (mirrors the reference's variable system) ---------- */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --paper: #f3eee7;
+  --cream: #e9e0d0;
+  --cream-2: #f4efe7;
+  --ink: #0a0a0a;
+  --ink-2: #171717;
+  --muted: #737373;
+  --muted-2: #a1a1a1;
+  --line: #d4cdc3;
+  --accent: #ff4c39;
+  --accent-deep: #ed2a15;
+  --accent-dark: #a51d0f;
+  --accent-soft: #ffa69d;
+  --container: 1280px;
+  --gutter: 40px;
 }
+@media (max-width: 991px) { :root { --gutter: 30px; } }
+@media (max-width: 767px) { :root { --gutter: 20px; } }
+@media (max-width: 479px) { :root { --gutter: 16px; } }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  --color-paper: var(--paper);
+  --color-cream: var(--cream);
+  --color-cream-2: var(--cream-2);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-muted: var(--muted);
+  --color-muted-2: var(--muted-2);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-deep: var(--accent-deep);
+  --color-accent-dark: var(--accent-dark);
+  --color-accent-soft: var(--accent-soft);
+  --font-sans: var(--font-urbanist), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-bebas), "Bebas Neue", Impact, sans-serif;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --animate-marquee: marquee var(--marquee-duration, 30s) linear infinite;
+  --animate-spin-slow: spin 18s linear infinite;
+  @keyframes marquee {
+    from { transform: translate3d(0, 0, 0); }
+    to { transform: translate3d(-50%, 0, 0); }
   }
 }
 
+html { scroll-behavior: smooth; overflow-x: clip; }
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
 }
+::selection { background: var(--accent); color: #fff; }
+/* Even out multi-line headings so no line ends with a single orphaned word. */
+h1, h2, h3 { text-wrap: balance; }
+
+@layer components {
+  .container-x {
+    width: 100%;
+    max-width: var(--container);
+    margin-inline: auto;
+    padding-inline: var(--gutter);
+  }
+  .section-y { padding-block: clamp(70px, 9vw, 128px); }
+  .h-display {
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    font-size: clamp(38px, 4.6vw, 64px);
+  }
+  .h-1 {
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    font-size: clamp(36px, 4.4vw, 64px);
+  }
+  .lead { color: var(--muted); font-size: clamp(15px, 1.2vw, 18px); line-height: 1.55; }
+  .eyebrow { color: var(--muted); font-size: 16px; }
+  .marquee-mask {
+    mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+  }
+  .text-gradient-fire {
+    background: linear-gradient(180deg, #ff4c39 0%, #c81f0d 45%, rgba(10, 10, 10, 0) 92%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  /* Home hero "MARKETING" fill: fiery orange, crimson, burgundy and near-black patches.
+     Each letter shows its slice of one word-wide gradient (see Hero.tsx). */
+  .hero-fire {
+    background-image:
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='0.55'/></svg>"),
+      radial-gradient(ellipse 5% 70% at 9% 62%, rgba(18, 2, 1, 0.9), transparent 70%),
+      radial-gradient(ellipse 4% 85% at 41% 55%, rgba(26, 3, 1, 0.85), transparent 70%),
+      radial-gradient(ellipse 6% 60% at 57% 75%, rgba(40, 4, 2, 0.8), transparent 72%),
+      radial-gradient(ellipse 5% 75% at 83% 45%, rgba(22, 2, 1, 0.88), transparent 70%),
+      radial-gradient(ellipse 3% 50% at 97% 60%, rgba(30, 3, 1, 0.8), transparent 70%),
+      radial-gradient(ellipse 14% 55% at 27% 32%, rgba(255, 150, 58, 0.85), transparent 70%),
+      radial-gradient(ellipse 10% 50% at 68% 28%, rgba(255, 128, 44, 0.8), transparent 70%),
+      radial-gradient(ellipse 12% 60% at 90% 80%, rgba(255, 110, 40, 0.55), transparent 70%),
+      linear-gradient(180deg, rgba(0, 0, 0, 0) 45%, rgba(60, 6, 2, 0.6) 100%),
+      linear-gradient(90deg, #4a0704 0%, #b3190b 7%, #ff4a16 16%, #ff7a22 25%, #f0430f 33%, #9c1309 42%, #e8380f 50%, #6e0b05 58%, #ff6a1c 66%, #ff8f2e 72%, #c92410 79%, #3e0503 86%, #e3330e 93%, #ff5a1c 100%);
+    background-blend-mode: overlay, normal, normal, normal, normal, normal, screen, screen, normal, multiply, normal;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+  }
+  .rich p { margin-bottom: 1em; }
+  .rich h2 { font-size: clamp(24px, 2.2vw, 32px); font-weight: 600; margin: 1.6em 0 .6em; letter-spacing: -0.01em; }
+  .rich h3 { font-size: 22px; font-weight: 600; margin: 1.4em 0 .5em; }
+  .rich ul { list-style: none; padding: 0; margin: 0 0 1em; }
+  .rich li { position: relative; padding-left: 18px; margin-bottom: .5em; }
+  .rich li::before { content: ""; position: absolute; left: 0; top: .62em; width: 7px; height: 7px; border-radius: 99px; background: var(--accent); }
+  .rich blockquote { border-left: 3px solid var(--accent); padding-left: 18px; color: var(--ink); font-size: 20px; margin: 1.4em 0; }
+}
+
+/* Hidden-until-animated helper: GSAP sets the visible state. No-JS & reduced motion stay visible. */
+.js [data-reveal] { opacity: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .js [data-reveal] { opacity: 1 !important; transform: none !important; }
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
+}
+
+input, textarea, select, button { font: inherit; }
