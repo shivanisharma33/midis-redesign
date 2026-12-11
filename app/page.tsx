@@ -2,7 +2,6 @@ import { Hero } from "@/components/sections/home/Hero";
 import { Ticker } from "@/components/sections/home/Ticker";
 import { AboutIntro } from "@/components/sections/home/AboutIntro";
 import { Process } from "@/components/sections/home/Process";
-import { Clients } from "@/components/sections/Clients";
 import { Values } from "@/components/sections/Values";
 import { Services } from "@/components/sections/Services";
 import { WorkStack } from "@/components/sections/WorkStack";
@@ -18,7 +17,6 @@ export default function HomePage() {
       <Hero />
       <Ticker />
       <AboutIntro />
-      <Clients />
       <Process />
       <Values />
       <Services />

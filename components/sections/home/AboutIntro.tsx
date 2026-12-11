@@ -8,7 +8,7 @@ export function AboutIntro() {
           {site.locations.map((l) => <li key={l}>{l}</li>)}
         </ul>
         <p data-text-fill className="text-[clamp(24px,2.4vw,32px)] font-semibold leading-[1.25] tracking-[-0.01em]">
-          We deliver innovative solutions to help your startup thrive by strategically building its presence in the market.
+          We design and develop modern websites and web applications that help your business look premium, earn trust and grow online.
         </p>
       </div>
     </section>

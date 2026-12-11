@@ -1,19 +1,19 @@
 @import "tailwindcss";
 
-/* ---------- MIDIS design tokens (mirrors the reference's variable system) ---------- */
+/* ---------- Nexora design tokens (from the Nexora brand guidelines) ---------- */
 :root {
-  --paper: #f3eee7;
-  --cream: #e9e0d0;
-  --cream-2: #f4efe7;
-  --ink: #0a0a0a;
-  --ink-2: #171717;
-  --muted: #737373;
-  --muted-2: #a1a1a1;
-  --line: #d4cdc3;
-  --accent: #ff4c39;
-  --accent-deep: #ed2a15;
-  --accent-dark: #a51d0f;
-  --accent-soft: #ffa69d;
+  --paper: #f4f6f8;      /* Light Gray */
+  --cream: #e7eaee;
+  --cream-2: #f7f8fa;
+  --ink: #1f2124;        /* Charcoal */
+  --ink-2: #2a2d31;
+  --muted: #6b7177;      /* Slate Gray */
+  --muted-2: #a3a8ae;
+  --line: #d6dadf;
+  --accent: #ff6a00;     /* Nexora Orange */
+  --accent-deep: #e44d00;/* Deep Orange */
+  --accent-dark: #a83800;
+  --accent-soft: #ffb27a;
   --container: 1280px;
   --gutter: 40px;
 }
@@ -34,7 +34,8 @@
   --color-accent-deep: var(--accent-deep);
   --color-accent-dark: var(--accent-dark);
   --color-accent-soft: var(--accent-soft);
-  --font-sans: var(--font-urbanist), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-bebas), "Bebas Neue", Impact, sans-serif;
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
   --animate-marquee: marquee var(--marquee-duration, 30s) linear infinite;
@@ -56,7 +57,9 @@ body {
 }
 ::selection { background: var(--accent); color: #fff; }
 /* Even out multi-line headings so no line ends with a single orphaned word. */
-h1, h2, h3 { text-wrap: balance; }
+@layer base {
+  h1, h2, h3 { text-wrap: balance; font-family: var(--font-heading); }
+}
 
 @layer components {
   .container-x {
@@ -84,26 +87,26 @@ h1, h2, h3 { text-wrap: balance; }
     mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
   }
   .text-gradient-fire {
-    background: linear-gradient(180deg, #ff4c39 0%, #c81f0d 45%, rgba(10, 10, 10, 0) 92%);
+    background: linear-gradient(180deg, #ff6a00 0%, #e44d00 45%, rgba(31, 33, 36, 0) 92%);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
   }
-  /* Home hero "MARKETING" fill: fiery orange, crimson, burgundy and near-black patches.
+  /* Home hero word fill: Nexora orange, deep orange and charcoal patches.
      Each letter shows its slice of one word-wide gradient (see Hero.tsx). */
   .hero-fire {
     background-image:
       url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='0.55'/></svg>"),
-      radial-gradient(ellipse 5% 70% at 9% 62%, rgba(18, 2, 1, 0.9), transparent 70%),
-      radial-gradient(ellipse 4% 85% at 41% 55%, rgba(26, 3, 1, 0.85), transparent 70%),
-      radial-gradient(ellipse 6% 60% at 57% 75%, rgba(40, 4, 2, 0.8), transparent 72%),
-      radial-gradient(ellipse 5% 75% at 83% 45%, rgba(22, 2, 1, 0.88), transparent 70%),
-      radial-gradient(ellipse 3% 50% at 97% 60%, rgba(30, 3, 1, 0.8), transparent 70%),
+      radial-gradient(ellipse 5% 70% at 9% 62%, rgba(31, 18, 8, 0.9), transparent 70%),
+      radial-gradient(ellipse 4% 85% at 41% 55%, rgba(40, 20, 6, 0.85), transparent 70%),
+      radial-gradient(ellipse 6% 60% at 57% 75%, rgba(60, 26, 4, 0.8), transparent 72%),
+      radial-gradient(ellipse 5% 75% at 83% 45%, rgba(34, 18, 6, 0.88), transparent 70%),
+      radial-gradient(ellipse 3% 50% at 97% 60%, rgba(44, 20, 6, 0.8), transparent 70%),
       radial-gradient(ellipse 14% 55% at 27% 32%, rgba(255, 150, 58, 0.85), transparent 70%),
       radial-gradient(ellipse 10% 50% at 68% 28%, rgba(255, 128, 44, 0.8), transparent 70%),
       radial-gradient(ellipse 12% 60% at 90% 80%, rgba(255, 110, 40, 0.55), transparent 70%),
-      linear-gradient(180deg, rgba(0, 0, 0, 0) 45%, rgba(60, 6, 2, 0.6) 100%),
-      linear-gradient(90deg, #4a0704 0%, #b3190b 7%, #ff4a16 16%, #ff7a22 25%, #f0430f 33%, #9c1309 42%, #e8380f 50%, #6e0b05 58%, #ff6a1c 66%, #ff8f2e 72%, #c92410 79%, #3e0503 86%, #e3330e 93%, #ff5a1c 100%);
+      linear-gradient(180deg, rgba(0, 0, 0, 0) 45%, rgba(70, 28, 2, 0.6) 100%),
+      linear-gradient(90deg, #5a2200 0%, #c24100 7%, #ff6a00 16%, #ff8f2e 25%, #f25c00 33%, #b33c00 42%, #ff7a1a 50%, #7a2e00 58%, #ff6a00 66%, #ffa040 72%, #e44d00 79%, #4a1c00 86%, #f26000 93%, #ff7a1a 100%);
     background-blend-mode: overlay, normal, normal, normal, normal, normal, screen, screen, normal, multiply, normal;
     -webkit-background-clip: text;
     background-clip: text;

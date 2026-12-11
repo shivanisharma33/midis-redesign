@@ -107,7 +107,7 @@ export function ApplyForm({ job }: { job: string }) {
       <label className="block text-[15px] font-medium">Portfolio / LinkedIn URL
         <input name="portfolio" type="url" placeholder="https://" className={`${field} mt-2`} /><Err msg={e.portfolio} />
       </label>
-      <label className="block text-[15px] font-medium">Why MIDIS?
+      <label className="block text-[15px] font-medium">Why Nexora?
         <textarea name="note" rows={4} placeholder="A few lines about you…" className={`${field} mt-2 h-auto resize-y rounded-2xl py-4`} />
       </label>
       <ArrowButton type="submit" disabled={pending} className="w-full sm:w-auto">{pending ? "Submitting…" : "Submit Application"}</ArrowButton>

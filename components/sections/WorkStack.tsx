@@ -20,7 +20,7 @@ function WorkCard({ w, priority = false }: { w: Work; priority?: boolean }) {
         <h3 className="text-[24px] font-medium">{w.title}</h3>
         <p className="mt-2 text-[17px] leading-[1.65] text-muted">{w.summary}</p>
         <div className="mt-6 border-t border-ink/20 pt-8">
-          <p className="text-[15px] text-muted">Client:</p>
+          <p className="text-[15px] text-muted">Ideal for:</p>
           <p className="mt-3 flex items-center gap-3 text-[20px]"><Dot />{w.client}</p>
         </div>
         <div className="mt-6 border-t border-ink/20 pt-8">
@@ -30,7 +30,7 @@ function WorkCard({ w, priority = false }: { w: Work; priority?: boolean }) {
         <div className="mt-10 lg:mt-auto lg:pt-10"><ArrowLink href={`/work/${w.slug}`}>See More</ArrowLink></div>
       </div>
       <div className="relative order-1 aspect-[16/11] overflow-hidden md:order-2 md:aspect-auto">
-        <Image src={w.img} alt={`${w.title} case study cover`} fill priority={priority} sizes="(min-width: 768px) 50vw, 100vw" className="object-cover transition-transform duration-[1.2s] ease-out-expo hover:scale-105" />
+        <Image src={w.img} alt="" fill priority={priority} sizes="(min-width: 768px) 50vw, 100vw" className="object-cover transition-transform duration-[1.2s] ease-out-expo hover:scale-105" />
       </div>
     </article>
   );
@@ -57,7 +57,7 @@ export function WorkStack({ heading = true, as = "h2" }: { heading?: boolean; as
   return (
     <section ref={ref} className={heading ? "section-y" : "pb-20 pt-12 lg:pb-32 lg:pt-16"}>
       <div className="container-x">
-        {heading && <CenterHeading as={as} title="Transforming Visions & Impact" lead="Stories of transformation through design, branding, SEO & AI-driven solutions. At Midis, we do more than deliver services — we craft experiences." />}
+        {heading && <CenterHeading as={as} title="What We Build" lead="From business websites to online stores and custom web apps — here's the kind of work Nexora designs and develops." />}
         <div className="mt-12 space-y-5 lg:mt-16">
           {works.map((w, i) => (
             <div key={w.slug} className="md:sticky" style={{ top: `${120 + i * 16}px` }}>

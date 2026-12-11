@@ -8,13 +8,13 @@ import { Cta } from "@/components/sections/Cta";
 
 export const metadata: Metadata = {
   title: "Services",
-  description: "Web design and development, SEO, graphic design, Google & Meta ads and AI solutions — everything you need under one roof from MIDIS.",
+  description: "Web design, web development, e-commerce, web applications and website care — everything you need under one roof from Nexora Technologies LLC.",
 };
 
 export default function ServicePage() {
   return (
     <>
-      <PageHero title="Discover the Creativity & Our Expertise" lead="Mix and match services or build an end-to-end growth stack — so you don't have to juggle multiple agencies." />
+      <PageHero title="Discover the Creativity & Our Expertise" lead="Design, development and ongoing care for your website — all from one team." />
       <Opportunity />
       <Services />
       <Faq />

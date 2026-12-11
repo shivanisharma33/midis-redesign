@@ -1,14 +1,17 @@
 import Image from "next/image";
 
 /**
- * Original MIDIS artwork from midis.in, never recoloured.
- * light: the white "midis" wordmark, for dark backgrounds.
- * default: the round "m" mark, which reads on light backgrounds.
+ * Nexora Technologies LLC logo artwork (public/assets/brand).
+ * variant "horizontal": mark + wordmark lockup, for the header.
+ * variant "full": stacked primary logo; pass light for dark backgrounds (white wordmark).
+ * variant "mark": the N icon only.
  */
-export function Logo({ className = "", light = false }: { className?: string; light?: boolean }) {
-  return light ? (
-    <Image src="/assets/brand/midis-logo-white.png" alt="MIDIS" width={1200} height={379} loading="eager" sizes="220px" className={`h-auto ${className}`} />
-  ) : (
-    <Image src="/assets/brand/midis-mark.png" alt="MIDIS" width={512} height={512} priority className={className} />
-  );
+export function Logo({ className = "", light = false, variant = "horizontal" }: { className?: string; light?: boolean; variant?: "horizontal" | "full" | "mark" }) {
+  if (variant === "mark") {
+    return <Image src="/assets/brand/nexora-mark.png" alt="Nexora" width={789} height={390} className={`h-auto ${className}`} />;
+  }
+  if (variant === "full") {
+    return <Image src={light ? "/assets/brand/nexora-logo-white.png" : "/assets/brand/nexora-logo.png"} alt="Nexora Technologies LLC" width={1323} height={709} sizes="260px" className={`h-auto ${className}`} />;
+  }
+  return <Image src="/assets/brand/nexora-horizontal.png" alt="Nexora Technologies LLC" width={1836} height={300} priority sizes="260px" className={`h-auto ${className}`} />;
 }

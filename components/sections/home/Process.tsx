@@ -38,16 +38,16 @@ export function Process() {
     <section ref={ref} className="bg-ink text-white">
       <div className="process-pin flex min-h-screen flex-col justify-center py-[70px] lg:py-[88px]">
         <div className="container-x">
-          <SplitHeading dark title={<>Our<br />Process</>} lead="From insight to impact. We believe in data-driven strategy and human-centric design — every project follows a clear path from research to measurable outcomes." />
+          <SplitHeading dark title={<>Our<br />Process</>} lead="From idea to launch. Every website and web app we build follows a clear, collaborative path — so you always know what happens next." />
           <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:mt-16 lg:grid-cols-4">
             {process.map((p) => (
-              <article key={p.n} className="process-card group relative aspect-[285/420] overflow-hidden rounded-[20px] will-change-transform">
+              <article key={p.title} className="process-card group relative aspect-[285/420] overflow-hidden rounded-[20px] will-change-transform">
                 <Image src={p.img} alt="" fill sizes="(min-width: 1024px) 300px, (min-width: 640px) 50vw, 100vw" className="object-cover transition-transform duration-700 group-hover:scale-105" />
-                <div aria-hidden className="absolute inset-0 bg-[linear-gradient(180deg,rgba(0,0,0,0.05)_0%,rgba(20,3,0,0.15)_45%,rgba(14,2,0,0.75)_100%)]" />
+                <div aria-hidden className="absolute inset-0 bg-[linear-gradient(180deg,rgba(0,0,0,0.05)_0%,rgba(31,33,36,0.15)_45%,rgba(20,21,23,0.8)_100%)]" />
                 <div className="relative flex h-full flex-col p-12 px-[clamp(28px,3.3vw,48px)]">
-                  <span className="self-end text-[clamp(56px,5vw,72px)] font-semibold leading-none tracking-[-0.03em]">{p.n}</span>
-                  <h3 className="mt-[clamp(32px,4vw,64px)] text-[24px] font-semibold">{p.title}</h3>
-                  <p className="mt-6 text-[17px] leading-[1.65]">{p.text}</p>
+                  <span aria-hidden className="size-3 self-end rounded-full bg-accent" />
+                  <h3 className="mt-auto text-[24px] font-semibold">{p.title}</h3>
+                  <p className="mt-4 text-[17px] leading-[1.65]">{p.text}</p>
                 </div>
               </article>
             ))}

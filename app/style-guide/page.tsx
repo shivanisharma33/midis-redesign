@@ -1,21 +1,21 @@
 import type { Metadata } from "next";
 import { ArrowLink } from "@/components/ui/ArrowButton";
 
-export const metadata: Metadata = { title: "Style Guide", description: "MIDIS design tokens: colours, typography and components." };
+export const metadata: Metadata = { title: "Style Guide", description: "Nexora design tokens: colours, typography and components." };
 
 const colors = [
-  ["Accent", "var(--accent)", "#FF4C39"], ["Accent Deep", "var(--accent-deep)", "#ED2A15"], ["Accent Dark", "var(--accent-dark)", "#A51D0F"],
-  ["Accent Soft", "var(--accent-soft)", "#FFA69D"], ["Ink", "var(--ink)", "#0A0A0A"], ["Muted", "var(--muted)", "#737373"],
-  ["Paper", "var(--paper)", "#F3EEE7"], ["Cream", "var(--cream)", "#E9E0D0"], ["White", "#fff", "#FFFFFF"],
+  ["Nexora Orange", "var(--accent)", "#FF6A00"], ["Deep Orange", "var(--accent-deep)", "#E44D00"], ["Accent Dark", "var(--accent-dark)", "#A83800"],
+  ["Accent Soft", "var(--accent-soft)", "#FFB27A"], ["Charcoal", "var(--ink)", "#1F2124"], ["Slate Gray", "var(--muted)", "#6B7177"],
+  ["Light Gray", "var(--paper)", "#F4F6F8"], ["Cream", "var(--cream)", "#E7EAEE"], ["White", "#fff", "#FFFFFF"],
 ];
 const type = [
-  ["Display", "font-display text-[clamp(56px,10vw,96px)] leading-none", "MARKETING"],
-  ["H1 / 64", "text-[64px] font-semibold tracking-[-0.02em] leading-[1.1]", "Heading One"],
-  ["H2 / 48", "text-[48px] font-medium tracking-[-0.02em] leading-tight", "Heading Two"],
-  ["H3 / 32", "text-[32px] font-semibold", "Heading Three"],
-  ["H4 / 24", "text-[24px] font-medium", "Heading Four"],
-  ["Body / 18", "text-[18px] text-muted", "Body copy for paragraphs and descriptions."],
-  ["Small / 14", "text-[14px] text-muted", "Small text for captions and meta."],
+  ["Display", "font-display text-[clamp(56px,10vw,96px)] leading-none", "DEVELOPMENT"],
+  ["H1", "text-[64px] font-semibold tracking-[-0.02em] leading-[1.1]", "Heading One"],
+  ["H2", "text-[48px] font-medium tracking-[-0.02em] leading-tight", "Heading Two"],
+  ["H3", "text-[32px] font-semibold", "Heading Three"],
+  ["H4", "text-[24px] font-medium", "Heading Four"],
+  ["Body", "text-[18px] text-muted", "Body copy for paragraphs and descriptions."],
+  ["Small", "text-[14px] text-muted", "Small text for captions and meta."],
 ];
 
 export default function StyleGuidePage() {
@@ -23,7 +23,7 @@ export default function StyleGuidePage() {
     <section className="pb-20 pt-12 lg:pb-32 lg:pt-[72px]">
       <div className="container-x">
         <h1 data-split className="text-center text-[clamp(38px,4.4vw,64px)] font-semibold tracking-[-0.02em]">Style Guide</h1>
-        <p data-reveal className="lead mt-5 text-center">The building blocks of the MIDIS website.</p>
+        <p data-reveal className="lead mt-5 text-center">The building blocks of the Nexora website.</p>
 
         <h2 className="mt-16 text-[32px] font-semibold">Colours</h2>
         <div data-reveal="stagger" className="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
@@ -34,10 +34,10 @@ export default function StyleGuidePage() {
             </div>
           ))}
         </div>
-        <div className="mt-4 h-28 rounded-2xl" style={{ background: "linear-gradient(90deg,#ff6a1f,#c81f0d 55%,#2a0300)" }} aria-label="Brand fire gradient" />
+        <div className="mt-4 h-28 rounded-2xl" style={{ background: "linear-gradient(90deg,#ff6a00,#e44d00 55%,#1f2124)" }} aria-label="Brand fire gradient" />
 
         <h2 className="mt-16 text-[32px] font-semibold">Typography</h2>
-        <p className="mt-2 text-muted">Urbanist (UI & headings) · Bebas Neue (display)</p>
+        <p className="mt-2 text-muted">Montserrat (headings) · Inter (body & UI) · Bebas Neue (display)</p>
         <div className="mt-6 divide-y divide-line rounded-3xl bg-white px-6 sm:px-10">
           {type.map(([n, c, s]) => (
             <div key={n} className="grid items-center gap-4 py-6 md:grid-cols-[160px_1fr]">

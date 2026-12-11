@@ -5,7 +5,7 @@ import { Cta } from "@/components/sections/Cta";
 
 export const metadata: Metadata = {
   title: "Packages",
-  description: "Digital & creative, growth & marketing, and AI & automation services from MIDIS — every package is quoted after a free consultation.",
+  description: "Design, development and website care packages from Nexora Technologies LLC — every package is quoted after a free consultation.",
 };
 
 export default function PricingPage() {

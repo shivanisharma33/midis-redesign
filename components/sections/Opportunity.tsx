@@ -1,7 +1,6 @@
 import Image from "next/image";
 import { TrendingUp } from "lucide-react";
 import { heroTags } from "@/lib/content";
-import { Counter } from "@/components/ui/Counter";
 import { Statement } from "@/components/ui/Heading";
 
 function MediaCard({ img, title, children, priority = false }: { img: string; title: string; children: React.ReactNode; priority?: boolean }) {
@@ -23,16 +22,16 @@ export function Opportunity() {
     <section className="pb-4 pt-10 lg:pt-[88px]">
       <div className="container-x">
         <Statement label="Who Are We?">
-          We are a passionate creative agency with over 15 years of experience in branding, design, digital marketing, and storytelling. We help businesses stand out with innovative strategies, stunning visuals, and impactful campaigns that drive engagement and growth.
+          Nexora Technologies LLC is a web design and development company. We help businesses stand out online with premium design, clean code and websites that are fast, secure and built to grow.
         </Statement>
         <div data-reveal="stagger" className="mt-14 grid gap-5 sm:grid-cols-2 lg:mt-16 lg:grid-cols-3">
-          <MediaCard img="/assets/abstract/experience-card.webp" title="Experience" priority>
-            <p className="text-[40px] font-semibold leading-none"><Counter value={15} suffix="+" /></p>
-            <p className="mt-3 max-w-[300px] text-[20px] leading-[1.4]">Years of work experience</p>
+          <MediaCard img="/assets/abstract/experience-card.webp" title="Design" priority>
+            <p className="font-heading text-[32px] font-semibold leading-none">Premium</p>
+            <p className="mt-3 max-w-[300px] text-[20px] leading-[1.4]">Interfaces that reflect your brand and win trust</p>
           </MediaCard>
-          <MediaCard img="/assets/abstract/reviews-card.webp" title="Client Reviews">
-            <p className="text-[40px] font-semibold leading-none"><Counter value={25} suffix="K+" /></p>
-            <p className="mt-3 max-w-[320px] text-[20px] leading-[1.4]">More than 25K client reviews</p>
+          <MediaCard img="/assets/abstract/reviews-card.webp" title="Development">
+            <p className="font-heading text-[32px] font-semibold leading-none">Built to Scale</p>
+            <p className="mt-3 max-w-[320px] text-[20px] leading-[1.4]">Fast, secure code on a modern stack</p>
           </MediaCard>
           <article className="flex min-h-[440px] flex-col rounded-3xl bg-cream p-8 sm:col-span-2 sm:aspect-auto sm:min-h-[360px] lg:col-span-1 lg:aspect-[387/500]">
             <h3 className="max-w-[320px] text-[24px] font-medium leading-[1.35]">Let&apos;s create something extraordinary!</h3>

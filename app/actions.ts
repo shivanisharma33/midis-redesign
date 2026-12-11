@@ -18,7 +18,7 @@ async function deliver(kind: string, payload: Record<string, string>) {
     const res = await fetch(url, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ kind, ...payload }) });
     if (!res.ok) throw new Error(`Webhook responded ${res.status}`);
   } else {
-    console.info(`[midis:${kind}]`, payload);
+    console.info(`[nexora:${kind}]`, payload);
   }
 }
 
@@ -55,8 +55,8 @@ export async function applyForJob(_: FormState, fd: FormData): Promise<FormState
 }
 
 export async function unlock(_: FormState, fd: FormData): Promise<FormState> {
-  const expected = process.env.SITE_PASSWORD ?? "midis";
+  const expected = process.env.SITE_PASSWORD ?? "nexora";
   if (str(fd, "password") !== expected) return { ok: false, message: "Incorrect password. Please try again." };
-  (await cookies()).set("midis_access", "1", { httpOnly: true, sameSite: "lax", path: "/", maxAge: 60 * 60 * 24 });
+  (await cookies()).set("nexora_access", "1", { httpOnly: true, sameSite: "lax", path: "/", maxAge: 60 * 60 * 24 });
   redirect("/");
 }

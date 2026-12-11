@@ -14,7 +14,7 @@ export function Faq() {
   return (
     <section className="section-y">
       <div className="container-x">
-        <CenterHeading title="Frequently Asked Question" lead={`Frequently asked questions about ${site.name} services`} />
+        <CenterHeading title="Frequently Asked Question" lead={`Frequently asked questions about ${site.shortName} services`} />
         <div role="tablist" aria-label="FAQ categories" data-reveal className="mt-10 flex flex-wrap justify-center gap-2 lg:mt-14">
           {tabs.map((t) => (
             <button

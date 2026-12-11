@@ -5,8 +5,8 @@ import { chromium } from "playwright";
 const base = process.argv[2] ?? "http://localhost:3210";
 const widths = [1920, 1440, 1366, 1280, 1024, 768, 430, 390, 375, 320];
 const routes = [
-  "/", "/service", "/work", "/work/ai-chatbot-for-client-b", "/work/seo-content-for-client-c", "/work/branding-revamp-for-client-a", "/work/generative-ai-for-client-d", "/about", "/pricing",
-  "/blog", "/blog/how-midis-is-transforming-businesses-with-smart-digital-growth",
+  "/", "/service", "/work", "/work/corporate-business-websites", "/work/e-commerce-stores", "/work/custom-web-applications", "/work/landing-pages-and-redesigns", "/about", "/pricing",
+  "/blog", "/blog/why-your-business-needs-a-fast-modern-website",
   "/career", "/contact", "/style-guide", "/licenses",
   "/changelog", "/coming-soon", "/instructions", "/401", "/privacy-policy", "/404",
 ];

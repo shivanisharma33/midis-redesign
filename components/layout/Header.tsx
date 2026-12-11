@@ -4,21 +4,13 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { ChevronDown, Menu, X } from "lucide-react";
-import { allPages, mainNav, site } from "@/lib/content";
+import { Mail, MapPin, Menu, X } from "lucide-react";
+import { mainNav, site } from "@/lib/content";
 import { ArrowLink } from "@/components/ui/ArrowButton";
 import { Logo } from "@/components/ui/Logo";
 
-const groups = [
-  { title: "Main Pages", links: allPages.main },
-  { title: "CMS Pages", links: allPages.cms },
-  { title: "Utility Pages", links: allPages.utility },
-  { title: "Legal", links: allPages.legal },
-];
-
 export function Header() {
   const pathname = usePathname();
-  const [megaOpen, setMegaOpen] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [hidden, setHidden] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -27,7 +19,7 @@ export function Header() {
 
   // Close menus on navigation.
   const [lastPath, setLastPath] = useState(pathname);
-  if (pathname !== lastPath) { setLastPath(pathname); setMegaOpen(false); setMobileOpen(false); }
+  if (pathname !== lastPath) { setLastPath(pathname); setMobileOpen(false); }
 
   // Hide on scroll down, reveal on scroll up.
   useEffect(() => {
@@ -45,7 +37,7 @@ export function Header() {
 
   useEffect(() => {
     document.body.style.overflow = mobileOpen ? "hidden" : "";
-    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") { setMobileOpen(false); setMegaOpen(false); } };
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") setMobileOpen(false); };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, [mobileOpen]);
@@ -54,12 +46,12 @@ export function Header() {
     <>
       <motion.header
         initial={{ y: -100 }}
-        animate={{ y: hidden && !megaOpen && !mobileOpen ? -110 : 0 }}
+        animate={{ y: hidden && !mobileOpen ? -110 : 0 }}
         transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
-        className={`fixed inset-x-0 top-0 z-50 transition-[background,box-shadow] duration-300 ${scrolled || megaOpen ? "bg-paper/90 backdrop-blur-md shadow-[0_1px_0_rgba(0,0,0,0.06)]" : "bg-paper"}`}
+        className={`fixed inset-x-0 top-0 z-50 transition-[background,box-shadow] duration-300 ${scrolled ? "bg-paper/90 backdrop-blur-md shadow-[0_1px_0_rgba(0,0,0,0.06)]" : "bg-paper"}`}
       >
         <div className="flex h-[88px] items-center justify-between px-[var(--gutter)] lg:h-[112px] lg:px-10">
-          <Link href="/" aria-label={`${site.name} home`} className="shrink-0"><Logo className="size-11 lg:size-12" /></Link>
+          <Link href="/" aria-label={`${site.name} home`} className="shrink-0"><Logo className="w-[170px] sm:w-[200px] lg:w-[230px]" /></Link>
 
           <nav aria-label="Main" className="hidden items-center gap-8 lg:flex">
             {mainNav.map((l) => (
@@ -67,43 +59,6 @@ export function Header() {
                 {l.label}
               </Link>
             ))}
-            <div className="relative" onMouseEnter={() => setMegaOpen(true)} onMouseLeave={() => setMegaOpen(false)}>
-              <button
-                aria-expanded={megaOpen}
-                aria-controls="mega-menu"
-                onClick={() => setMegaOpen((v) => !v)}
-                className="flex cursor-pointer items-center gap-1 text-[16px] transition-colors hover:text-accent"
-              >
-                All Pages <ChevronDown className={`size-4 transition-transform duration-300 ${megaOpen ? "rotate-180" : ""}`} />
-              </button>
-              <AnimatePresence>
-                {megaOpen && (
-                  <motion.div
-                    id="mega-menu"
-                    initial={{ opacity: 0, y: 12 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: 8 }}
-                    transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
-                    className="absolute left-1/2 top-full w-[760px] -translate-x-1/2 pt-6"
-                  >
-                    <div className="grid grid-cols-4 gap-6 rounded-3xl bg-white p-8 shadow-[0_30px_60px_-20px_rgba(0,0,0,0.25)]">
-                      {groups.map((g) => (
-                        <div key={g.title}>
-                          <p className="mb-4 text-[14px] text-muted">{g.title}</p>
-                          <ul className="space-y-2.5">
-                            {g.links.map((l) => (
-                              <li key={l.href}>
-                                <Link href={l.href} className={`text-[15px] transition-colors hover:text-accent ${pathname === l.href ? "text-accent" : ""}`}>{l.label}</Link>
-                              </li>
-                            ))}
-                          </ul>
-                        </div>
-                      ))}
-                    </div>
-                  </motion.div>
-                )}
-              </AnimatePresence>
-            </div>
           </nav>
 
           <div className="flex items-center gap-3">
@@ -137,13 +92,9 @@ export function Header() {
                   </motion.li>
                 ))}
               </ul>
-              <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.6 }} className="mt-auto grid grid-cols-2 gap-6 pt-10 text-[15px]">
-                {groups.slice(1).map((g) => (
-                  <div key={g.title}>
-                    <p className="mb-3 text-white/50">{g.title}</p>
-                    <ul className="space-y-2">{g.links.map((l) => <li key={l.href}><Link href={l.href}>{l.label}</Link></li>)}</ul>
-                  </div>
-                ))}
+              <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.6 }} className="mt-auto space-y-4 pt-10 text-[15px] text-white/80">
+                <a href={`mailto:${site.email}`} className="flex items-start gap-3 break-all"><Mail className="mt-0.5 size-5 shrink-0 text-accent" />{site.email}</a>
+                <p className="flex items-start gap-3"><MapPin className="mt-0.5 size-5 shrink-0 text-accent" />{site.address}</p>
               </motion.div>
             </nav>
           </motion.div>

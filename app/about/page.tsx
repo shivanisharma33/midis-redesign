@@ -1,15 +1,14 @@
 import type { Metadata } from "next";
 import { Statement } from "@/components/ui/Heading";
-import { Impact, Team } from "@/components/sections/about/AboutSections";
+import { Founder, Impact } from "@/components/sections/about/AboutSections";
 import { Awards } from "@/components/sections/about/Awards";
-import { Clients } from "@/components/sections/Clients";
 import { Values } from "@/components/sections/Values";
 import { Faq } from "@/components/sections/Faq";
 import { Cta } from "@/components/sections/Cta";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "MIDIS specializes in accelerating startup growth — building bold, memorable brands with precision, creativity, and impact.",
+  description: "Nexora Technologies LLC designs and develops modern, premium websites and web applications for growing businesses.",
 };
 
 export default function AboutPage() {
@@ -17,16 +16,15 @@ export default function AboutPage() {
     <>
       <section className="pt-12 lg:pt-[72px]">
         <div className="container-x">
-          <h1 className="sr-only">About MIDIS</h1>
-          <Statement label="Not Just Another Digital Agency">
-            At Midis, we look at things differently. We&apos;re not just about delivering a service and moving on. We&apos;re about building a brand presence that lasts. A website that isn&apos;t just pretty but also fast. Content that isn&apos;t just SEO-friendly but actually enjoyable to read. Campaigns that don&apos;t just get clicks but bring customers who stick.
+          <h1 className="sr-only">About Nexora Technologies LLC</h1>
+          <Statement label="Not Just Another Web Agency">
+            At Nexora, we look at things differently. We don&apos;t just deliver a website and move on. We build a digital presence that lasts. A website that isn&apos;t just beautiful but also fast. Code that isn&apos;t just working but clean and scalable. A partnership that doesn&apos;t end at launch.
           </Statement>
         </div>
       </section>
       <Impact />
-      <Clients />
+      <Founder />
       <Values />
-      <Team />
       <Awards />
       <Faq />
       <Cta />

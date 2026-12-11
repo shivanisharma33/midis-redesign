@@ -34,10 +34,9 @@ export default async function BlogPost({ params }: PageProps<"/blog/[slug]">) {
         <div data-parallax="0.08" className="relative mt-12 aspect-[1200/500] overflow-hidden rounded-3xl">
           <Image src={post.img} alt="" fill priority sizes="(min-width: 1280px) 1200px, 100vw" className="object-cover" />
         </div>
-        <div className="mt-6 grid grid-cols-3 text-[15px]">
-          <span>{post.read ?? "Midis"}</span>
-          <span className="text-center">{post.category}</span>
-          <time className="text-right">{post.date}</time>
+        <div className="mt-6 flex justify-between text-[15px]">
+          <span>{post.read ?? "Nexora Technologies"}</span>
+          <span>{post.category}</span>
         </div>
 
         <div className="mt-16 grid gap-12 lg:mt-20 lg:grid-cols-[1fr_350px] lg:gap-14">

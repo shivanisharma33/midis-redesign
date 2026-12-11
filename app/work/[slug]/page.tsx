@@ -17,7 +17,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps<"/work/[slug]">): Promise<Metadata> {
   const { slug } = await params;
   const w = works.find((x) => x.slug === slug);
-  return w ? { title: `${w.title} — Case Study`, description: w.summary, openGraph: { images: [w.img] } } : {};
+  return w ? { title: w.title, description: w.summary, openGraph: { images: [w.img] } } : {};
 }
 
 export default async function WorkDetail({ params }: PageProps<"/work/[slug]">) {
@@ -27,7 +27,7 @@ export default async function WorkDetail({ params }: PageProps<"/work/[slug]">) 
   const w = works[idx];
   const next = works[(idx + 1) % works.length];
 
-  const info = [["Client", w.client], ["Category", w.category], ["Work Period", w.period], ["Industry", w.industry]].filter((r): r is [string, string] => Boolean(r[1]));
+  const info = [["Ideal for", w.client], ["Category", w.category], ["Work Period", w.period], ["Industry", w.industry]].filter((r): r is [string, string] => Boolean(r[1]));
   const sections = ([["The Challenge", w.challenge], ["Our Approach", w.solution], ["The Outcome", w.results]] as const).filter(([, ps]) => ps.length > 0);
 
   return (
@@ -42,7 +42,7 @@ export default async function WorkDetail({ params }: PageProps<"/work/[slug]">) 
             <p data-reveal className="max-w-[490px] text-[16px] leading-[1.6] text-muted">{w.summary}</p>
           </div>
           <div data-parallax="0.1" className="relative mt-10 aspect-[1200/500] overflow-hidden rounded-3xl">
-            <Image src={w.img} alt={`${w.title} key visual`} fill priority sizes="(min-width: 1280px) 1200px, 100vw" className="object-cover" />
+            <Image src={w.img} alt="" fill priority sizes="(min-width: 1280px) 1200px, 100vw" className="object-cover" />
           </div>
           {w.stats.length > 0 && <div data-reveal="stagger" className={`mt-14 grid grid-cols-2 gap-4 ${w.stats.length > 2 ? "lg:grid-cols-4" : ""}`}>
             {w.stats.map((s) => (
@@ -77,10 +77,10 @@ export default async function WorkDetail({ params }: PageProps<"/work/[slug]">) 
           </div>
           <Link href={`/work/${next.slug}`} className="group relative block overflow-hidden rounded-3xl bg-ink p-8 text-white lg:p-14">
             <Image src={next.img} alt="" fill sizes="100vw" className="object-cover opacity-50 transition-all duration-700 group-hover:scale-105 group-hover:opacity-70" />
-            <span className="relative block text-[16px] text-white/80">Next project</span>
+            <span className="relative block text-[16px] text-white/80">Next</span>
             <span className="relative mt-2 block text-[clamp(40px,6vw,88px)] font-semibold tracking-[-0.03em]">{next.title}</span>
           </Link>
-          <div className="mt-8 text-center"><ArrowLink href="/work" variant="outline-dark">All case studies</ArrowLink></div>
+          <div className="mt-8 text-center"><ArrowLink href="/work" variant="outline-dark">All projects</ArrowLink></div>
         </div>
       </section>
       <Cta />

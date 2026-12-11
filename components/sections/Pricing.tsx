@@ -2,7 +2,7 @@ import Link from "next/link";
 import { plans } from "@/lib/content";
 import { CenterHeading } from "@/components/ui/Heading";
 
-/** Service packages. MIDIS quotes every package after a consultation, so no prices are shown. */
+/** Service packages. Nexora quotes every package after a consultation, so no prices are shown. */
 export function Pricing({ as = "h2" }: { as?: "h1" | "h2" }) {
   return (
     <section className={as === "h1" ? "pb-20 pt-12 lg:pb-32 lg:pt-16" : "section-y"}>
@@ -10,7 +10,7 @@ export function Pricing({ as = "h2" }: { as?: "h1" | "h2" }) {
         <CenterHeading
           as={as}
           title="Everything You Need Under One Roof"
-          lead="Mix and match services or build an end-to-end growth stack. We design, develop, write, run ads, and integrate AI — so you don't have to juggle multiple agencies."
+          lead="Pick what you need or combine everything. We design, develop and look after your website — so you don't have to juggle multiple vendors."
         />
 
         <div data-reveal="stagger" className="mt-10 grid gap-5 md:grid-cols-2 lg:mt-14 lg:grid-cols-3">
