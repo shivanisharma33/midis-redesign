@@ -7,7 +7,7 @@ export const site = {
   tagline: "Web design & development for a connected future",
   description:
     "Starvora Solutions designs and develops fast, modern websites and web applications that help businesses look premium, earn trust and grow online.",
-  url: "https://www.nexoratechnologies.com",
+  url: "https://www.starvorasolutions.com",
   email: "nexoratechsolutions2026@gmail.com",
   address: "4/1, Prem Nagar, Janakpuri, New Delhi, Delhi 110058",
   locations: ["Web Design", "Web Development", "E-commerce", "Worldwide"],
