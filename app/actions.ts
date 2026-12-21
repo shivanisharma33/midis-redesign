@@ -18,7 +18,7 @@ async function deliver(kind: string, payload: Record<string, string>) {
     const res = await fetch(url, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ kind, ...payload }) });
     if (!res.ok) throw new Error(`Webhook responded ${res.status}`);
   } else {
-    console.info(`[nexora:${kind}]`, payload);
+    console.info(`[starvora:${kind}]`, payload);
   }
 }
 

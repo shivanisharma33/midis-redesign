@@ -24,7 +24,7 @@ export function Values() {
   return (
     <section className="section-y">
       <div className="container-x">
-        <SplitHeading title="What You'll Gain With Nexora" lead="When you work with Nexora, you're not just hiring a vendor — you're gaining a long-term technology partner." alignLead="right" />
+        <SplitHeading title="What You'll Gain With Starvora" lead="When you work with Starvora, you're not just hiring a vendor — you're gaining a long-term technology partner." alignLead="right" />
         <div data-reveal="stagger" className="mt-12 grid gap-4 md:grid-cols-2 md:gap-6 lg:mt-16">
           <div data-parallax="0.12" className="relative aspect-[59/35] overflow-hidden rounded-2xl">
             <Image src="/assets/abstract/values-partnership.webp" alt="" fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover object-[center_35%]" />

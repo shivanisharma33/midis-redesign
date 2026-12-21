@@ -9,7 +9,7 @@ export const QuoteMark = ({ className = "" }: { className?: string }) => (
   <svg viewBox="0 0 40 30" className={className} fill="currentColor" aria-hidden><path d="M0 0h16v16L8 30H2l6-14H0zM22 0h16v16l-8 14h-6l6-14h-8z" /></svg>
 );
 
-/** Brand notes from the Nexora brand guidelines. */
+/** Brand notes from the Starvora brand guidelines. */
 const notes = [
   { icon: Rocket, title: "Modern", text: "Contemporary, clean and relevant." },
   { icon: Gem, title: "Premium", text: "High-quality, refined and professional." },
@@ -25,10 +25,10 @@ export function Impact() {
         <div data-reveal="stagger" className="mt-12 grid gap-4 md:grid-cols-[1fr_2fr] lg:mt-16">
           <figure className="flex flex-col rounded-3xl bg-accent p-8 text-white md:row-span-2">
             <QuoteMark className="w-10" />
-            <blockquote className="mt-6 text-[22px] font-semibold leading-[1.4]">You don&apos;t just need a website. You need a partner who understands your goals and builds the technology to reach them. That&apos;s Nexora.</blockquote>
+            <blockquote className="mt-6 text-[22px] font-semibold leading-[1.4]">You don&apos;t just need a website. You need a partner who understands your goals and builds the technology to reach them. That&apos;s Starvora.</blockquote>
             <figcaption className="mt-auto flex items-center gap-4 pt-10">
               <span className="grid size-14 shrink-0 place-items-center rounded-full bg-white p-2"><Logo variant="mark" className="w-full" /></span>
-              <span><span className="block font-semibold">Nexora Technologies LLC</span><span className="block text-[14px] text-white/80">Web design &amp; development</span></span>
+              <span><span className="block font-semibold">Starvora Solutions</span><span className="block text-[14px] text-white/80">Web design &amp; development</span></span>
             </figcaption>
           </figure>
           <div className="grid gap-4 sm:grid-cols-2">
@@ -51,7 +51,7 @@ export function Founder() {
   return (
     <section className="section-y">
       <div className="container-x">
-        <CenterHeading title="Meet Our Founder" lead="The person behind Nexora Technologies LLC." />
+        <CenterHeading title="Meet Our Founder" lead="The person behind Starvora Solutions." />
         <div data-reveal className="mx-auto mt-12 grid max-w-[1000px] items-center gap-8 overflow-hidden rounded-3xl bg-white p-6 sm:p-10 md:grid-cols-[320px_1fr] lg:mt-16 lg:gap-14">
           <div className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-ink">
             {founder.img ? (

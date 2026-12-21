@@ -9,8 +9,8 @@ export function Testimonials() {
         <div className="absolute inset-0"><Image src="/assets/abstract/testimonials-bg.webp" alt="" fill sizes="100vw" className="object-cover opacity-90" /></div>
         <div className="absolute inset-0 bg-black/35" />
         <div className="relative flex h-full flex-col items-center justify-center px-6 text-center">
-          <h2 data-split className="text-[clamp(40px,4.6vw,64px)] font-semibold leading-[1.1] tracking-[-0.02em]">Why Nexora and<br />Not Someone Else?</h2>
-          <p data-reveal className="mt-6 max-w-[430px] text-[17px] leading-[1.6]">There are plenty of web agencies out there. Here&apos;s what makes working with Nexora different.</p>
+          <h2 data-split className="text-[clamp(40px,4.6vw,64px)] font-semibold leading-[1.1] tracking-[-0.02em]">Why Starvora and<br />Not Someone Else?</h2>
+          <p data-reveal className="mt-6 max-w-[430px] text-[17px] leading-[1.6]">There are plenty of web agencies out there. Here&apos;s what makes working with Starvora different.</p>
         </div>
       </div>
 

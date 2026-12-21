@@ -4,7 +4,7 @@ import { site } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "How Nexora Technologies LLC collects, uses, and safeguards your information when you browse our website or reach out for our services.",
+  description: "How Starvora Solutions collects, uses, and safeguards your information when you browse our website or reach out for our services.",
 };
 
 // Review this policy with your legal advisor before publishing.
@@ -12,7 +12,7 @@ export default function PrivacyPage() {
   return (
     <DocPage
       title="Privacy Policy"
-      lead="Learn how Nexora Technologies LLC collects, uses, and safeguards your information when you browse our website or reach out for our web design and development services."
+      lead="Learn how Starvora Solutions collects, uses, and safeguards your information when you browse our website or reach out for our web design and development services."
     >
       <ul>
         <li><strong>No data selling.</strong> We never sell, rent, or trade your personal information to third-party brokers or advertisers.</li>
@@ -21,7 +21,7 @@ export default function PrivacyPage() {
       </ul>
 
       <h2>Overview &amp; scope</h2>
-      <p>This Privacy Policy applies to Nexora Technologies LLC (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;), operating this website. We are a web design and development company providing UI/UX design, website development, e-commerce development, web applications, and website maintenance services.</p>
+      <p>This Privacy Policy applies to Starvora Solutions (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;), operating this website. We are a web design and development company providing UI/UX design, website development, e-commerce development, web applications, and website maintenance services.</p>
       <p>This policy outlines our transparent data handling practices. It applies specifically to information gathered when you visit our website, interact with our content, or contact us through our consultation and inquiry forms.</p>
 
       <h2>Information we collect</h2>

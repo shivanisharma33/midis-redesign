@@ -26,7 +26,7 @@ export function BigWordmark({ className = "" }: { className?: string }) {
         </linearGradient>
       </defs>
       <text x="0" y="232" textLength="1000" lengthAdjust="spacingAndGlyphs" fontFamily="var(--font-montserrat), sans-serif" fontWeight="800" fontSize="300" fill="url(#wm)" letterSpacing="-6">
-        {"NEXORA".split("").map((c, i) => <tspan key={i}>{c}</tspan>)}
+        {"STARVORA".split("").map((c, i) => <tspan key={i}>{c}</tspan>)}
       </text>
     </svg>
   );

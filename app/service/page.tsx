@@ -8,7 +8,7 @@ import { Cta } from "@/components/sections/Cta";
 
 export const metadata: Metadata = {
   title: "Services",
-  description: "Web design, web development, e-commerce, web applications and website care — everything you need under one roof from Nexora Technologies LLC.",
+  description: "Web design, web development, e-commerce, web applications and website care — everything you need under one roof from Starvora Solutions.",
 };
 
 export default function ServicePage() {

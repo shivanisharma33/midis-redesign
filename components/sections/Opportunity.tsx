@@ -22,7 +22,7 @@ export function Opportunity() {
     <section className="pb-4 pt-10 lg:pt-[88px]">
       <div className="container-x">
         <Statement label="Who Are We?">
-          Nexora Technologies LLC is a web design and development company. We help businesses stand out online with premium design, clean code and websites that are fast, secure and built to grow.
+          Starvora Solutions is a web design and development company. We help businesses stand out online with premium design, clean code and websites that are fast, secure and built to grow.
         </Statement>
         <div data-reveal="stagger" className="mt-14 grid gap-5 sm:grid-cols-2 lg:mt-16 lg:grid-cols-3">
           <MediaCard img="/assets/abstract/experience-card.webp" title="Design" priority>

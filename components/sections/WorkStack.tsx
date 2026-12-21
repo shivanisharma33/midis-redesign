@@ -57,7 +57,7 @@ export function WorkStack({ heading = true, as = "h2" }: { heading?: boolean; as
   return (
     <section ref={ref} className={heading ? "section-y" : "pb-20 pt-12 lg:pb-32 lg:pt-16"}>
       <div className="container-x">
-        {heading && <CenterHeading as={as} title="What We Build" lead="From business websites to online stores and custom web apps — here's the kind of work Nexora designs and develops." />}
+        {heading && <CenterHeading as={as} title="What We Build" lead="From business websites to online stores and custom web apps — here's the kind of work Starvora designs and develops." />}
         <div className="mt-12 space-y-5 lg:mt-16">
           {works.map((w, i) => (
             <div key={w.slug} className="md:sticky" style={{ top: `${120 + i * 16}px` }}>

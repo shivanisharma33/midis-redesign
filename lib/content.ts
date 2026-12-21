@@ -1,12 +1,12 @@
-// Single source of truth for Nexora Technologies LLC site copy and data.
+// Single source of truth for Starvora Solutions site copy and data.
 // Edit this file to change text, services, projects, posts, FAQs and contact details.
 
 export const site = {
-  name: "Nexora Technologies LLC",
-  shortName: "Nexora",
+  name: "Starvora Solutions",
+  shortName: "Starvora",
   tagline: "Web design & development for a connected future",
   description:
-    "Nexora Technologies LLC designs and develops fast, modern websites and web applications that help businesses look premium, earn trust and grow online.",
+    "Starvora Solutions designs and develops fast, modern websites and web applications that help businesses look premium, earn trust and grow online.",
   url: "https://www.nexoratechnologies.com",
   email: "nexoratechsolutions2026@gmail.com",
   address: "4/1, Prem Nagar, Janakpuri, New Delhi, Delhi 110058",
@@ -96,7 +96,7 @@ export type Work = {
   stats: { value: string; label: string }[];
   challenge: string[]; solution: string[]; results: string[]; quote?: { text: string; by: string };
 };
-/** What Nexora builds. Each entry describes a type of project and how we approach it. */
+/** What Starvora builds. Each entry describes a type of project and how we approach it. */
 export const works: Work[] = [
   {
     slug: "corporate-business-websites", title: "Corporate & Business Websites", img: "/assets/abstract/case-branding.webp",
@@ -152,12 +152,12 @@ export const works: Work[] = [
   },
 ];
 
-/** Principles Nexora works by, shown in the "Why Nexora" section. */
+/** Principles Starvora works by, shown in the "Why Starvora" section. */
 export const testimonials: { name: string; role: string; img?: string; quote: string }[] = [
-  { name: "Modern", role: "Contemporary, clean and relevant", img: "/assets/brand/nexora-mark.png", quote: "We build with today's best tools and design trends, so your website feels current and stays easy to evolve." },
-  { name: "Premium", role: "High-quality, refined, professional", img: "/assets/brand/nexora-mark.png", quote: "Every pixel and every line of code is crafted with care. Your website should look and feel as good as your business." },
-  { name: "Innovative", role: "Forward-thinking and technology-driven", img: "/assets/brand/nexora-mark.png", quote: "We bring smart solutions to everyday problems — from automation to custom features that set you apart." },
-  { name: "Trustworthy", role: "Reliable, secure, built for long-term value", img: "/assets/brand/nexora-mark.png", quote: "Secure builds, honest timelines and support after launch. We're a partner you can rely on." },
+  { name: "Modern", role: "Contemporary, clean and relevant", img: "/assets/brand/starvora-mark.png", quote: "We build with today's best tools and design trends, so your website feels current and stays easy to evolve." },
+  { name: "Premium", role: "High-quality, refined, professional", img: "/assets/brand/starvora-mark.png", quote: "Every pixel and every line of code is crafted with care. Your website should look and feel as good as your business." },
+  { name: "Innovative", role: "Forward-thinking and technology-driven", img: "/assets/brand/starvora-mark.png", quote: "We bring smart solutions to everyday problems — from automation to custom features that set you apart." },
+  { name: "Trustworthy", role: "Reliable, secure, built for long-term value", img: "/assets/brand/starvora-mark.png", quote: "Secure builds, honest timelines and support after launch. We're a partner you can rely on." },
 ];
 
 /** Service packages. Every package is quoted after a consultation, so no prices are shown. */
@@ -192,10 +192,10 @@ export const posts: Post[] = [
     pullQuote: "Your website works for you around the clock. Make sure it represents you well.",
     body: [
       { h: "Your website is your first impression", p: ["Before a customer calls, emails or visits, they almost always look you up online. In those first few seconds they decide whether your business looks credible, professional and worth their time.", "A modern, well-designed website builds that trust instantly. An outdated or slow one quietly sends people to your competitors."] },
-      { h: "Speed matters", p: ["Visitors expect pages to load quickly, especially on mobile. Every extra moment of waiting increases the chance they leave.", "At Nexora we build lean, optimized sites — compressed images, clean code and modern hosting — so your pages load fast everywhere."] },
+      { h: "Speed matters", p: ["Visitors expect pages to load quickly, especially on mobile. Every extra moment of waiting increases the chance they leave.", "At Starvora we build lean, optimized sites — compressed images, clean code and modern hosting — so your pages load fast everywhere."] },
       { h: "Design that guides people to act", p: ["Good design is more than looking nice. Clear layouts, readable typography and obvious calls to action help visitors find what they need and take the next step.", "We design every page around your goals, whether that's an enquiry, a booking or a sale."] },
       { h: "Built to grow with you", p: ["Your business will change, and your website should keep up. We build on flexible, scalable foundations with an easy content editor, so adding pages, products or features is simple.", "With ongoing care — updates, security and performance checks — your site stays healthy long after launch."] },
-      { h: "Ready to upgrade?", p: ["If your website no longer reflects the quality of your business, it's time for a change.", "Nexora Technologies designs and develops modern websites and web applications built for a connected, intelligent future. Let's talk about what yours could be."] },
+      { h: "Ready to upgrade?", p: ["If your website no longer reflects the quality of your business, it's time for a change.", "Starvora Solutions designs and develops modern websites and web applications built for a connected, intelligent future. Let's talk about what yours could be."] },
     ],
   },
 ];
@@ -204,7 +204,7 @@ export const posts: Post[] = [
 export const founder: { name: string; role: string; img?: string; bio: string } = {
   name: "Dheeraj Gotra",
   role: "Founder",
-  bio: "Dheeraj Gotra founded Nexora Technologies LLC to help businesses build a modern, premium presence online. As Founder, Dheeraj leads the company's vision and makes sure every website and web application Nexora delivers is fast, secure and built for long-term value.",
+  bio: "Dheeraj Gotra founded Starvora Solutions to help businesses build a modern, premium presence online. As Founder, Dheeraj leads the company's vision and makes sure every website and web application Starvora delivers is fast, secure and built for long-term value.",
 };
 
 export const whyChoose = [
@@ -215,5 +215,5 @@ export const whyChoose = [
 ];
 
 export const changelog = [
-  { version: "Launch", notes: ["Website rebranded as Nexora Technologies LLC, focused on web design and development", "New logo, brand colours and typography from the Nexora brand guidelines"] },
+  { version: "Launch", notes: ["Website rebranded as Starvora Solutions, focused on web design and development", "New logo, brand colours and typography from the Starvora brand guidelines"] },
 ];

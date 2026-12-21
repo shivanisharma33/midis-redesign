@@ -9,7 +9,7 @@ import { Cta } from "@/components/sections/Cta";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Book a free consultation with Nexora Technologies LLC about your website or web application.",
+  description: "Book a free consultation with Starvora Solutions about your website or web application.",
 };
 
 const cards = [
@@ -36,7 +36,7 @@ export default function ContactPage() {
       </section>
       <section className="section-y">
         <div className="container-x">
-          <CenterHeading title={<>Build Your Website<br />With Nexora</>} lead="Take the first step towards digital excellence. During our consultation, we'll review your current website and goals, and plan the right solution together." />
+          <CenterHeading title={<>Build Your Website<br />With Starvora</>} lead="Take the first step towards digital excellence. During our consultation, we'll review your current website and goals, and plan the right solution together." />
           <div data-reveal="stagger" className="mt-12 grid gap-4 sm:grid-cols-2">
             {cards.map(({ icon: Icon, title, sub, href }) => (
               <a key={title} href={href} target={href.startsWith("http") ? "_blank" : undefined} rel="noreferrer" className="group flex flex-col items-center rounded-2xl bg-cream px-6 py-8 text-center transition-colors duration-500 hover:bg-[#dde1e6]">

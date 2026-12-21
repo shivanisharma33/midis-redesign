@@ -16,7 +16,7 @@ export default function LicensesPage() {
       <p><strong>Lucide</strong> icons are used under the ISC License. The value icons are original SVG artwork.</p>
       <h2>Brand &amp; imagery</h2>
       <ul>
-        <li><strong>Nexora logo and favicon</strong> belong to Nexora Technologies LLC.</li>
+        <li><strong>Starvora logo and favicon</strong> belong to Starvora Solutions.</li>
         <li><strong>Section artwork</strong> (the abstract orange gradients in <code>public/assets/abstract</code>) is original artwork generated from code in <code>scripts/generate-abstract.mjs</code>.</li>
         <li>The hero lettering texture is original artwork generated from code in <code>scripts/generate-assets.mjs</code>.</li>
       </ul>

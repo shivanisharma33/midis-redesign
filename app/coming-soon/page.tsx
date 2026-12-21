@@ -3,7 +3,7 @@ import Image from "next/image";
 import { Countdown } from "@/components/ui/Countdown";
 import { SidebarSubscribe } from "@/components/ui/Forms";
 
-export const metadata: Metadata = { title: "Coming Soon", description: "Something new from Nexora is on the way." };
+export const metadata: Metadata = { title: "Coming Soon", description: "Something new from Starvora is on the way." };
 
 export default function ComingSoonPage() {
   return (

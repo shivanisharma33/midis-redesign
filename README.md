@@ -1,6 +1,6 @@
-# Nexora Technologies LLC — Website
+# Starvora Solutions — Website
 
-Multi-page site for Nexora Technologies LLC, a web design and development company, built with Next.js 16 (App Router), TypeScript, Tailwind CSS 4, GSAP + ScrollTrigger, Framer Motion and Lucide. Colours and typography follow the Nexora brand guidelines (Nexora Orange `#FF6A00`, Deep Orange `#E44D00`, Charcoal `#1F2124`; Montserrat + Inter).
+Multi-page site for Starvora Solutions, a web design and development company, built with Next.js 16 (App Router), TypeScript, Tailwind CSS 4, GSAP + ScrollTrigger, Framer Motion and Lucide. Colours and typography follow the Starvora brand guidelines (Starvora Orange `#FF6A00`, Deep Orange `#E44D00`, Charcoal `#1F2124`; Montserrat + Inter).
 
 ## Run
 
@@ -33,7 +33,7 @@ The contact, newsletter, career application and password forms run as server act
 
 ## Content & images
 
-- `public/assets/brand/`: the Nexora logo — `nexora-logo.png` (primary, stacked), `nexora-logo-white.png` (white wordmark for dark backgrounds), `nexora-horizontal.png` (header lockup) and `nexora-mark.png` (icon). `app/icon.png` and `app/apple-icon.png` are the favicons.
+- `public/assets/brand/`: the Starvora Solutions logo — `starvora-logo.png` / `starvora-logo-white.png` (stacked), `starvora-horizontal.png` / `starvora-horizontal-white.png` (header and footer lockups; white versions for dark backgrounds) and `starvora-mark.png` (star icon). `app/icon.png` and `app/apple-icon.png` are the favicons; `public/assets/og-starvora.jpg` is the social share image.
 - `public/assets/abstract/`: abstract orange-gradient section artwork rendered from code by `node scripts/generate-abstract.mjs` (WebP).
 
 ## QA scripts

@@ -8,7 +8,7 @@ import { Cta } from "@/components/sections/Cta";
 
 export const metadata: Metadata = {
   title: "Careers",
-  description: "Join Nexora Technologies LLC. Send us your details and portfolio — let's build something amazing together.",
+  description: "Join Starvora Solutions. Send us your details and portfolio — let's build something amazing together.",
 };
 
 export default function CareerPage() {

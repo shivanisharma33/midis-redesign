@@ -35,7 +35,7 @@ export default async function BlogPost({ params }: PageProps<"/blog/[slug]">) {
           <Image src={post.img} alt="" fill priority sizes="(min-width: 1280px) 1200px, 100vw" className="object-cover" />
         </div>
         <div className="mt-6 flex justify-between text-[15px]">
-          <span>{post.read ?? "Nexora Technologies"}</span>
+          <span>{post.read ?? "Starvora Solutions"}</span>
           <span>{post.category}</span>
         </div>
 

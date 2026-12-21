@@ -19,7 +19,7 @@ export function Footer() {
       <div className="px-[var(--gutter)] pt-20 lg:px-10 lg:pt-[88px]">
         <div className="flex flex-col justify-between gap-12 lg:flex-row">
           <div className="max-w-[400px]">
-            <Logo variant="full" light className="w-[180px] lg:w-[220px]" />
+            <Logo light className="w-[200px] lg:w-[250px]" />
             <p className="mt-6 text-[14px] leading-[1.45]">{site.description}</p>
           </div>
           <div className="w-full max-w-[446px]">

@@ -2,7 +2,7 @@ import Link from "next/link";
 import { plans } from "@/lib/content";
 import { CenterHeading } from "@/components/ui/Heading";
 
-/** Service packages. Nexora quotes every package after a consultation, so no prices are shown. */
+/** Service packages. Starvora quotes every package after a consultation, so no prices are shown. */
 export function Pricing({ as = "h2" }: { as?: "h1" | "h2" }) {
   return (
     <section className={as === "h1" ? "pb-20 pt-12 lg:pb-32 lg:pt-16" : "section-y"}>

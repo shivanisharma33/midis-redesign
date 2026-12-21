@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: { default: `${site.name} — ${site.tagline}`, template: `%s | ${site.shortName}` },
   description: site.description,
-  openGraph: { type: "website", siteName: site.name, images: ["/assets/og-nexora.jpg"] },
+  openGraph: { type: "website", siteName: site.name, images: ["/assets/og-starvora.jpg"] },
   twitter: { card: "summary_large_image" },
 };
 

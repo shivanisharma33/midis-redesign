@@ -4,7 +4,7 @@ import { BlogIndex } from "@/components/sections/BlogIndex";
 
 export const metadata: Metadata = {
   title: "Blog",
-  description: "Insights, strategy and innovation from the Nexora team.",
+  description: "Insights, strategy and innovation from the Starvora team.",
 };
 
 export default function BlogPage() {

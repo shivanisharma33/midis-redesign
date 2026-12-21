@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { ArrowLink } from "@/components/ui/ArrowButton";
 
-export const metadata: Metadata = { title: "Style Guide", description: "Nexora design tokens: colours, typography and components." };
+export const metadata: Metadata = { title: "Style Guide", description: "Starvora design tokens: colours, typography and components." };
 
 const colors = [
-  ["Nexora Orange", "var(--accent)", "#FF6A00"], ["Deep Orange", "var(--accent-deep)", "#E44D00"], ["Accent Dark", "var(--accent-dark)", "#A83800"],
+  ["Starvora Orange", "var(--accent)", "#FF6A00"], ["Deep Orange", "var(--accent-deep)", "#E44D00"], ["Accent Dark", "var(--accent-dark)", "#A83800"],
   ["Accent Soft", "var(--accent-soft)", "#FFB27A"], ["Charcoal", "var(--ink)", "#1F2124"], ["Slate Gray", "var(--muted)", "#6B7177"],
   ["Light Gray", "var(--paper)", "#F4F6F8"], ["Cream", "var(--cream)", "#E7EAEE"], ["White", "#fff", "#FFFFFF"],
 ];
@@ -23,7 +23,7 @@ export default function StyleGuidePage() {
     <section className="pb-20 pt-12 lg:pb-32 lg:pt-[72px]">
       <div className="container-x">
         <h1 data-split className="text-center text-[clamp(38px,4.4vw,64px)] font-semibold tracking-[-0.02em]">Style Guide</h1>
-        <p data-reveal className="lead mt-5 text-center">The building blocks of the Nexora website.</p>
+        <p data-reveal className="lead mt-5 text-center">The building blocks of the Starvora website.</p>
 
         <h2 className="mt-16 text-[32px] font-semibold">Colours</h2>
         <div data-reveal="stagger" className="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">

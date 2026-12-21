@@ -5,7 +5,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { whyChoose } from "@/lib/content";
 
-/** "Why choose Nexora" list over the glow backdrop; hovering a row highlights it and tilts the image card. */
+/** "Why choose Starvora" list over the glow backdrop; hovering a row highlights it and tilts the image card. */
 export function Awards() {
   const [hover, setHover] = useState<number | null>(null);
   return (
@@ -13,7 +13,7 @@ export function Awards() {
       <Image src="/assets/abstract/why-choose-bg.webp" alt="" fill sizes="100vw" className="object-cover object-center" />
       <div aria-hidden className="absolute inset-0 bg-[linear-gradient(90deg,rgba(7,3,2,0.85)_0%,rgba(7,3,2,0.55)_50%,rgba(7,3,2,0.1)_100%)]" />
       <div className="container-x relative">
-        <h2 data-split className="text-[clamp(40px,4.4vw,64px)] font-semibold tracking-[-0.02em]">Why Choose Nexora</h2>
+        <h2 data-split className="text-[clamp(40px,4.4vw,64px)] font-semibold tracking-[-0.02em]">Why Choose Starvora</h2>
         <p data-reveal className="mt-3 text-[16px] text-white/50">For your success</p>
         <div className="mt-12 grid items-end gap-10 lg:grid-cols-[285px_1fr] lg:gap-14">
           <motion.div

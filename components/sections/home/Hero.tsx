@@ -35,7 +35,7 @@ export function Hero() {
       <div className="px-[var(--gutter)] lg:px-16">
         <div className="flex items-center justify-between pt-4 text-[clamp(20px,2.6vw,36px)] font-semibold leading-none lg:pt-6">
           <span className="hero-label">WEB DESIGN &amp;</span>
-          <span className="hero-label">NEXORA</span>
+          <span className="hero-label">STARVORA</span>
         </div>
         <h1 className="hero-word mt-4 text-center font-display leading-[0.8] tracking-[0.005em] lg:mt-6">
           <span className="sr-only">{site.name} — {site.tagline}</span>

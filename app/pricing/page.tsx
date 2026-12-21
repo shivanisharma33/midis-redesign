@@ -5,7 +5,7 @@ import { Cta } from "@/components/sections/Cta";
 
 export const metadata: Metadata = {
   title: "Packages",
-  description: "Design, development and website care packages from Nexora Technologies LLC — every package is quoted after a free consultation.",
+  description: "Design, development and website care packages from Starvora Solutions — every package is quoted after a free consultation.",
 };
 
 export default function PricingPage() {

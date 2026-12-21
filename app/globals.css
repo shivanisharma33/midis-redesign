@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* ---------- Nexora design tokens (from the Nexora brand guidelines) ---------- */
+/* ---------- Starvora design tokens (from the Starvora brand guidelines) ---------- */
 :root {
   --paper: #f4f6f8;      /* Light Gray */
   --cream: #e7eaee;
@@ -10,7 +10,7 @@
   --muted: #6b7177;      /* Slate Gray */
   --muted-2: #a3a8ae;
   --line: #d6dadf;
-  --accent: #ff6a00;     /* Nexora Orange */
+  --accent: #ff6a00;     /* Starvora Orange */
   --accent-deep: #e44d00;/* Deep Orange */
   --accent-dark: #a83800;
   --accent-soft: #ffb27a;
@@ -92,7 +92,7 @@ body {
     background-clip: text;
     color: transparent;
   }
-  /* Home hero word fill: Nexora orange, deep orange and charcoal patches.
+  /* Home hero word fill: Starvora orange, deep orange and charcoal patches.
      Each letter shows its slice of one word-wide gradient (see Hero.tsx). */
   .hero-fire {
     background-image:

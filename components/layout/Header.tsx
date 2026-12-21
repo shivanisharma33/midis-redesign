@@ -51,7 +51,7 @@ export function Header() {
         className={`fixed inset-x-0 top-0 z-50 transition-[background,box-shadow] duration-300 ${scrolled ? "bg-paper/90 backdrop-blur-md shadow-[0_1px_0_rgba(0,0,0,0.06)]" : "bg-paper"}`}
       >
         <div className="flex h-[88px] items-center justify-between px-[var(--gutter)] lg:h-[112px] lg:px-10">
-          <Link href="/" aria-label={`${site.name} home`} className="shrink-0"><Logo className="w-[170px] sm:w-[200px] lg:w-[230px]" /></Link>
+          <Link href="/" aria-label={`${site.name} home`} className="shrink-0"><Logo className="w-[150px] sm:w-[175px] lg:w-[200px]" /></Link>
 
           <nav aria-label="Main" className="hidden items-center gap-8 lg:flex">
             {mainNav.map((l) => (
